@@ -26,9 +26,10 @@ langchain-text-splitters==1.1.2
 # 前端：gradio 由 HF Spaces 按 README 的 sdk_version 自动安装，不在此重复指定
 
 # 配置 / 工具
-pydantic==2.13.3
-pydantic-settings==2.14.0
-numpy==2.3.5
+# pydantic 放宽区间：HF 注入的 gradio[mcp]==6.13.0 要求 pydantic<=2.12.5，故不钉死
+pydantic>=2.7,<2.13
+pydantic-settings>=2.5
+numpy>=1.26,<3
 loguru==0.7.3
 python-dotenv==1.2.2
 
