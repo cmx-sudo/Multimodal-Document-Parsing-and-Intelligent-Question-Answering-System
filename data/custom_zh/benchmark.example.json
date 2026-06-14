@@ -1,0 +1,61 @@
+{
+  "version": "0.1-example",
+  "description": "自建中文文档问答测试集（示例条目，正式版应包含 100 条）",
+  "data": [
+    {
+      "id": "papers-001",
+      "category": "papers",
+      "doc": "papers/transformer.pdf",
+      "question": "Transformer 中 self-attention 的计算复杂度是多少？",
+      "answer": "O(n^2 * d)",
+      "answers": ["O(n^2 * d)", "O(n²·d)"],
+      "relevant_pages": [4, 5],
+      "is_chart": false,
+      "notes": "答案分布在 4.1 节末尾与表 1"
+    },
+    {
+      "id": "papers-002",
+      "category": "papers",
+      "doc": "papers/transformer.pdf",
+      "question": "图 1 展示了什么模型架构？",
+      "answer": "Transformer 的编码器-解码器架构",
+      "relevant_pages": [3],
+      "relevant_figures": [1],
+      "is_chart": false
+    },
+    {
+      "id": "reports-001",
+      "category": "reports",
+      "doc": "reports/nvda_2026q1.pdf",
+      "question": "公司 2026 Q1 的总营收是多少？同比增长百分之多少？",
+      "answer": "总营收 260 亿美元，同比增长 78%",
+      "answers": [
+        "总营收 260 亿美元，同比增长 78%",
+        "260亿美元，同比+78%"
+      ],
+      "relevant_pages": [2, 3],
+      "relevant_tables": [1],
+      "is_chart": true,
+      "notes": "数值答案触发 Relaxed Acc，容忍 5% 误差"
+    },
+    {
+      "id": "reports-002",
+      "category": "reports",
+      "doc": "reports/nvda_2026q1.pdf",
+      "question": "数据中心业务线在 2026 Q1 的营收占比是多少？",
+      "answer": "约 87%",
+      "relevant_pages": [4],
+      "relevant_figures": [2],
+      "is_chart": true
+    },
+    {
+      "id": "manuals-001",
+      "category": "manuals",
+      "doc": "manuals/qwen_api.pdf",
+      "question": "调用 Qwen3-VL API 时，messages 字段中如何携带图像？",
+      "answer": "在 user 消息的 content 数组中添加 type='image_url' 元素，url 字段填 base64 或 https 链接",
+      "relevant_pages": [12, 13],
+      "is_chart": false
+    }
+  ]
+}
