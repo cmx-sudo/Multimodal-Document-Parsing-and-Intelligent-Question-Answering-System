@@ -4,7 +4,7 @@ emoji: 📄
 colorFrom: indigo
 colorTo: blue
 sdk: gradio
-sdk_version: 4.44.0
+sdk_version: 6.13.0
 app_file: space_app.py
 pinned: false
 ---
